@@ -7,8 +7,6 @@ import { restoreScrollOnReload } from "@/lib/restore-scroll";
 import { ribbon } from "@/lib/ribbon";
 import { riseFooter } from "@/lib/rise-footer";
 
-const HOLD_TESTIMONIALS = 0.5;
-
 function showHoveredServiceOnRibbon(list: HTMLElement, signal: AbortSignal) {
   list.querySelectorAll("li").forEach(li => li.addEventListener("pointerenter", () => ribbon.setWords([li.dataset.word!]), { signal }));
   list.addEventListener("pointerleave", () => ribbon.setWords(null), { signal });
@@ -37,13 +35,6 @@ function settleOnto(section: Element) {
     snap: { snapTo: (value, self) => (self && self.direction > 0 ? 1 : value), duration: { min: 0.25, max: 0.6 }, delay: 0.08, ease: "power2.out" } });
 }
 
-function holdTestimonials(section: HTMLElement) {
-  section.classList.add("is-pinned");
-  if (section.offsetHeight > innerHeight + 1) { section.classList.remove("is-pinned"); return; }
-  settleOnto(section);
-  ScrollTrigger.create({ trigger: section, start: "top top", end: () => "+=" + innerHeight * HOLD_TESTIMONIALS, pin: true, invalidateOnRefresh: true });
-}
-
 function pinContactUnderFooter(finale: Element, foot: Element) {
   settleOnto(finale);
   finale.classList.add("is-pinned");
@@ -55,16 +46,13 @@ function animateOnScroll() {
   mm.add({ motion: "(prefers-reduced-motion: no-preference)", wide: "(min-width: 900px)" }, ctx => {
     const { motion, wide } = ctx.conditions!;
     const meth = document.getElementById("methode")!, finale = document.querySelector(".finale")!, foot = document.querySelector("footer")!;
-    const testimonials = document.getElementById("temoignages");
 
     if (motion) stackMethodCards(meth);
-    if (motion && wide && testimonials) holdTestimonials(testimonials);
     if (motion && wide) pinContactUnderFooter(finale, foot);
     ScrollTrigger.create({ onUpdate: self => ribbon.kick(self.getVelocity() / 2600) });
 
     return () => {
       meth.classList.remove("is-pinned"); finale.classList.remove("is-pinned");
-      testimonials?.classList.remove("is-pinned");
     };
   });
   return mm;

@@ -47,9 +47,9 @@ export default function Home() {
         <Hero />
         <Services />
         <Projects />
+        <Testimonials />
         <Method />
         <About />
-        <Testimonials />
       </main>
 
       <div className="finale">
