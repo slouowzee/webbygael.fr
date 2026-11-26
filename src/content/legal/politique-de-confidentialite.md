@@ -1,8 +1,8 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 21 octobre 2026*
+*Dernière mise à jour : 26 novembre 2026*
 
-Cette politique décrit comment Gaël Pilet collecte et traite vos données personnelles lorsque vous utilisez le site webbygael.fr ou lorsque vous recevez et signez un devis, ou lorsque vous utilisez votre espace client, conformément au Règlement Général sur la Protection des Données (RGPD).
+Cette politique décrit comment Gaël Pilet collecte et traite vos données personnelles lorsque vous utilisez le site webbygael.fr ou lorsque vous recevez et signez un devis, lorsque vous utilisez votre espace client, ou lorsque je vous contacte pour vous proposer mes services, conformément au Règlement Général sur la Protection des Données (RGPD).
 
 ## Responsable du traitement
 
@@ -48,6 +48,14 @@ Un cookie de session est déposé à la connexion. Il sert uniquement à vous re
 
 Lorsque vous validez une étape ou laissez un commentaire, j'enregistre le texte saisi, le nom indiqué, la date et, pour une validation, l'adresse IP et le navigateur utilisés. Les commentaires servent au suivi du projet : n'y indiquez pas de données sensibles.
 
+Une fois la livraison finale validée, vous pouvez laisser un avis sur le projet : une note, un texte, votre nom et, si vous le souhaitez, votre entreprise. Il n'est publié sur ce site que si vous cochez la case qui l'autorise, et vous pouvez retirer cet accord à tout moment en m'écrivant.
+
+### Prospection
+
+Je contacte des commerces et des professionnels, surtout autour de La Rochelle, pour leur proposer la création ou la refonte de leur site. Je relève pour cela, sur leur fiche Google Maps et sur leur site internet, qui sont publics : le nom du commerce, son adresse, son téléphone, son site et, s'il y figure, l'email affiché. J'y ajoute un diagnostic technique du site (vitesse sur mobile, affichage sur téléphone, connexion sécurisée), la note Google et le nombre d'avis, puis l'historique de nos échanges.
+
+Vous pouvez refuser à tout moment, sans vous justifier : par le lien de désinscription présent dans chaque email, en répondant STOP, ou en me le disant au téléphone. Vous n'êtes alors plus contacté.
+
 ### Hébergement (journaux techniques)
 
 Le site est hébergé chez HG-Hosting (France). Comme tout hébergeur, il peut conserver des journaux techniques de connexion (adresse IP, horodatage) à des fins de sécurité, pendant 1 an (article L34-1 du Code des postes et des communications électroniques). Ces données ne sont pas exploitées par Gaël Pilet à d'autres fins.
@@ -59,6 +67,8 @@ Le site est hébergé chez HG-Hosting (France). Comme tout hébergeur, il peut c
 - Mesurer l'audience du site à des fins statistiques
 - Établir les devis, recueillir et prouver leur acceptation, facturer les prestations
 - Vous informer de l'avancement de vos projets, échanger avec vous, vous remettre vos documents et sécuriser l'accès à votre espace client
+- Recueillir votre avis et, avec votre accord, le publier sur le site
+- Proposer mes services aux professionnels dont le site pourrait être créé ou amélioré
 
 ## Base légale
 
@@ -74,7 +84,10 @@ Pour les devis, leur signature et les factures, il repose :
 Pour l'espace client, il repose :
 
 - sur l'exécution du contrat pour le suivi du projet, les échanges et la remise des documents ;
-- sur mon intérêt légitime à sécuriser l'accès à votre espace (journal des connexions) et à conserver la preuve de vos validations.
+- sur mon intérêt légitime à sécuriser l'accès à votre espace (journal des connexions) et à conserver la preuve de vos validations ;
+- sur votre consentement pour la publication de votre avis, que vous pouvez retirer à tout moment.
+
+Pour la prospection : mon intérêt légitime à faire connaître mon activité auprès de professionnels, pour une offre en rapport avec leur activité.
 
 Pour la mesure d'audience : mon intérêt légitime à connaître la fréquentation du site et à l'améliorer.
 
@@ -82,13 +95,17 @@ Pour la mesure d'audience : mon intérêt légitime à connaître la fréquentat
 
 Les données du formulaire sont transmises par email à Gaël Pilet uniquement. Aucune donnée n'est vendue ni cédée à des tiers, hormis Cal.com pour la prise de rendez-vous.
 
-Les devis, les preuves de signature, les factures et le contenu de l'espace client sont hébergés en France chez HG-Hosting et sauvegardés en France chez OVHcloud, dont la messagerie achemine aussi les emails correspondants. Ces prestataires interviennent comme sous-traitants techniques.
+Les devis, les preuves de signature, les factures et le contenu de l'espace client sont hébergés en France chez HG-Hosting et sauvegardés en France chez OVHcloud, dont la messagerie achemine aussi les emails correspondants. Il en va de même pour les données de prospection ; le diagnostic de vitesse passe par l'outil PageSpeed Insights de Google, qui ne reçoit que l'adresse du site. Ces prestataires interviennent comme sous-traitants techniques.
+
+Un avis dont vous avez accepté la publication est visible de tous sur webbygael.fr.
 
 ## Durée de conservation
 
 Les données transmises via le formulaire sont conservées 3 ans à compter du dernier contact, sauf obligation légale contraire ou relation contractuelle en cours.
 
 Les statistiques d'audience sont conservées 13 mois maximum.
+
+Les données de prospection sont conservées 3 ans à compter de leur collecte ou de votre dernier contact avec moi, puis supprimées automatiquement. Si vous refusez d'être contacté, je garde votre email, votre téléphone et la référence de votre fiche Google sur une liste d'opposition pendant 3 ans, uniquement pour ne plus vous contacter.
 
 Les devis acceptés, les preuves de signature et les factures sont conservés 10 ans à compter de la clôture de l'exercice comptable concerné : c'est la durée de conservation des pièces comptables, et celle des contrats conclus en ligne avec un consommateur à partir de 120 €. Les devis restés sans suite sont conservés 3 ans à compter du dernier contact.
 
@@ -97,7 +114,8 @@ Pour l'espace client :
 - le suivi d'un projet, les échanges, les validations et les fichiers remis sont conservés pendant le projet, puis 5 ans après sa fin, durée pendant laquelle un litige peut naître (article 2224 du Code civil, article L110-4 du Code de commerce) ;
 - l'accès à l'espace est fermé 2 ans après la fin de votre dernier projet ou, à défaut, après votre dernier devis accepté ; vos documents restent disponibles sur simple demande pendant leur durée de conservation ;
 - le journal des connexions est conservé 6 mois ;
-- une session dure 30 jours au plus ; un lien de connexion est effacé dès qu'il est utilisé ou expiré.
+- une session dure 30 jours au plus ; un lien de connexion est effacé dès qu'il est utilisé ou expiré ;
+- votre avis est conservé avec le projet ; s'il est publié, il reste en ligne jusqu'à ce que vous retiriez votre accord.
 
 ## Vos droits
 
