@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 26 novembre 2026*
+*Dernière mise à jour : 1er décembre 2026*
 
 Cette politique décrit comment Gaël Pilet collecte et traite vos données personnelles lorsque vous utilisez le site webbygael.fr ou lorsque vous recevez et signez un devis, lorsque vous utilisez votre espace client, ou lorsque je vous contacte pour vous proposer mes services, conformément au Règlement Général sur la Protection des Données (RGPD).
 
@@ -52,7 +52,7 @@ Une fois la livraison finale validée, vous pouvez laisser un avis sur le projet
 
 ### Prospection
 
-Je contacte des commerces et des professionnels, surtout autour de La Rochelle, pour leur proposer la création ou la refonte de leur site. Je relève pour cela, sur leur fiche Google Maps et sur leur site internet, qui sont publics : le nom du commerce, son adresse, son téléphone, son site et, s'il y figure, l'email affiché. J'y ajoute un diagnostic technique du site (vitesse sur mobile, affichage sur téléphone, connexion sécurisée), la note Google et le nombre d'avis, puis l'historique de nos échanges.
+Je contacte des commerces et des professionnels, surtout autour de La Rochelle, pour leur proposer la création ou la refonte de leur site. Je relève pour cela, sur OpenStreetMap, base de données cartographique libre, le nom du commerce, sa catégorie et l'adresse de son site, puis, sur son site internet, l'email affiché. Ces sources sont publiques. J'y ajoute un diagnostic technique du site (vitesse sur mobile, affichage sur téléphone, connexion sécurisée), puis l'historique de nos échanges.
 
 Vous pouvez refuser à tout moment, sans vous justifier : par le lien de désinscription présent dans chaque email, en répondant STOP, ou en me le disant au téléphone. Vous n'êtes alors plus contacté.
 
@@ -105,7 +105,7 @@ Les données transmises via le formulaire sont conservées 3 ans à compter du d
 
 Les statistiques d'audience sont conservées 13 mois maximum.
 
-Les données de prospection sont conservées 3 ans à compter de leur collecte ou de votre dernier contact avec moi, puis supprimées automatiquement. Si vous refusez d'être contacté, je garde votre email, votre téléphone et la référence de votre fiche Google sur une liste d'opposition pendant 3 ans, uniquement pour ne plus vous contacter.
+Les données de prospection sont conservées 3 ans à compter de leur collecte ou de votre dernier contact avec moi, puis supprimées automatiquement. Si vous refusez d'être contacté, je garde votre email et la référence de votre commerce sur une liste d'opposition pendant 3 ans, uniquement pour ne plus vous contacter.
 
 Les devis acceptés, les preuves de signature et les factures sont conservés 10 ans à compter de la clôture de l'exercice comptable concerné : c'est la durée de conservation des pièces comptables, et celle des contrats conclus en ligne avec un consommateur à partir de 120 €. Les devis restés sans suite sont conservés 3 ans à compter du dernier contact.
 
