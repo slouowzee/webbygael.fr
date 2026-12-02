@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 1er décembre 2026*
+*Dernière mise à jour : 2 décembre 2026*
 
 Cette politique décrit comment Gaël Pilet collecte et traite vos données personnelles lorsque vous utilisez le site webbygael.fr ou lorsque vous recevez et signez un devis, lorsque vous utilisez votre espace client, ou lorsque je vous contacte pour vous proposer mes services, conformément au Règlement Général sur la Protection des Données (RGPD).
 
@@ -52,7 +52,7 @@ Une fois la livraison finale validée, vous pouvez laisser un avis sur le projet
 
 ### Prospection
 
-Je contacte des commerces et des professionnels, surtout autour de La Rochelle, pour leur proposer la création ou la refonte de leur site. Je relève pour cela, sur OpenStreetMap, base de données cartographique libre, le nom du commerce, sa catégorie et l'adresse de son site, puis, sur son site internet, l'email affiché. Ces sources sont publiques. J'y ajoute un diagnostic technique du site (vitesse sur mobile, affichage sur téléphone, connexion sécurisée), puis l'historique de nos échanges.
+Je contacte des commerces et des professionnels, surtout autour de La Rochelle, pour leur proposer la création ou la refonte de leur site. Je relève pour cela, sur OpenStreetMap, base de données cartographique libre, le nom du commerce, sa catégorie et l'adresse de son site, puis, sur son site internet, l'email affiché. Ces sources sont publiques. J'y ajoute un diagnostic technique du site (technologies utilisées, affichage sur téléphone, vitesse, référencement, connexion sécurisée), une capture d'écran de sa page d'accueil et une note sur son design, puis l'historique de nos échanges.
 
 Vous pouvez refuser à tout moment, sans vous justifier : par le lien de désinscription présent dans chaque email, en répondant STOP, ou en me le disant au téléphone. Vous n'êtes alors plus contacté.
 
@@ -95,7 +95,7 @@ Pour la mesure d'audience : mon intérêt légitime à connaître la fréquentat
 
 Les données du formulaire sont transmises par email à Gaël Pilet uniquement. Aucune donnée n'est vendue ni cédée à des tiers, hormis Cal.com pour la prise de rendez-vous.
 
-Les devis, les preuves de signature, les factures et le contenu de l'espace client sont hébergés en France chez HG-Hosting et sauvegardés en France chez OVHcloud, dont la messagerie achemine aussi les emails correspondants. Il en va de même pour les données de prospection ; le diagnostic de vitesse passe par l'outil PageSpeed Insights de Google, qui ne reçoit que l'adresse du site. Ces prestataires interviennent comme sous-traitants techniques.
+Les devis, les preuves de signature, les factures et le contenu de l'espace client sont hébergés en France chez HG-Hosting et sauvegardés en France chez OVHcloud, dont la messagerie achemine aussi les emails correspondants. Il en va de même pour les données de prospection. Deux outils de Google y interviennent : PageSpeed Insights, qui ne reçoit que l'adresse du site et renvoie son diagnostic et une capture de la page d'accueil, et Gemini, à qui j'envoie cette capture pour noter le design du site. J'utilise l'offre payante de Gemini : Google n'utilise pas ces contenus pour améliorer ses produits et ne les garde que peu de temps, pour détecter les abus. Google peut traiter ces données aux États-Unis ; ce transfert est encadré par le cadre de protection des données UE-États-Unis (Data Privacy Framework), auquel Google LLC adhère, et à défaut par les clauses contractuelles types de la Commission européenne. Ces prestataires interviennent comme sous-traitants techniques.
 
 Un avis dont vous avez accepté la publication est visible de tous sur webbygael.fr.
 
